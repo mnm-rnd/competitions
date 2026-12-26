@@ -1,5 +1,5 @@
 catboost==0.23.2
-lightgbm==2.3.1
+lightgbm==4.7.0
 
 ## uncomment these lines if you are not using colab
 # tqdm==4.46.0
